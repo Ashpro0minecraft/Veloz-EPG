@@ -36,15 +36,15 @@ All EPG files are publicly accessible and regularly updated.
 
 ### 📡 Airtel Digital TV
 
-https://github.com/Ashpro0minecraft/Veloz-EPG/airtel.xml.gz
+https://ashpro0minecraft.github.io/Veloz-EPG/airtel.xml.gz
 
 ### 📡 Tata Play
 
-https://github.com/Ashpro0minecraft/Veloz-EPG/tataplay.xml.gz
+https://ashpro0minecraft.github.io/Veloz-EPG/tataplay.xml.gz
 
 ### 📡 Dish TV
 
-https://github.com/Ashpro0minecraft/Veloz-EPG/dishtv.xml.gz
+https://ashpro0minecraft.github.io/Veloz-EPG/dishtv.xml.gz
 
 📌 All EPG files are **GZIP-compressed (`.xml.gz`)** for:
 - Faster loading
